@@ -2,9 +2,7 @@ Welcome to the GxUnit_3.0 wiki!
 
 This is a community project to get GxUnit to mass-usage :).
 
-GXUnit has been working for a while and here is all its history (you can check the discontinued [blog](http://gxunit.blogspot.com.uy/) and [forum](https://groups.google.com/forum/#!forum/proyectogxunit) )
-
-The idea is build on top of the existing tool and refactor it a little to achieve the following goals:
+GXUnit has been working for a while and here is all its history (you can check the discontinued [blog](http://gxunit.blogspot.com.uy/) and [forum](https://groups.google.com/forum/#!forum/proyectogxunit) ). The idea is to build on top of the existing work and refactor it a little to achieve the following goals:
 
 1) A tool that is easy to install and an individual decision to use it or not (meaning: if one developer in a team uses the tool, we don't need everybody and GxServer to install the extension - they would if they want to generate or execute tests - ) only.
 
